@@ -1,0 +1,28 @@
+{
+  "start": 5100,
+  "end": 5129,
+  "T": 32,
+  "episodes": 4096,
+  "seed_base": 760000000000,
+  "device": "cpu",
+  "endpoint": "admission_only.accuracy - tree_only.accuracy",
+  "B64": "positive",
+  "B96": "negative",
+  "paired_t": "two-sided Holm 12",
+  "torch": "2.14.0",
+  "numpy": "1.26.4",
+  "source_sha256": {
+    "run.py": "8bcdba23fe0811a2597e5f34a24b687b5d1e79e0a632d0940c48c82c1bce9ce5",
+    "analysis.py": "75ecc51dde01cdb20a8fc7b28db24186ed6181c6a0e9a6a3645b6ba3f8928b2a",
+    "protocol.py": "d49b4d43dd6eb59e71b2515d89b0c6aa6c737b3ac6894e8f01fa116460b2db1e",
+    "witness.py": "2c56cb89233ac92f8c3234c79471b0bec611a819b93152db36a4d21f23e41b51",
+    "plots.py": "edd6b194ba66492bbfe84cf0d94ea7c2b8d1b6eb8754373b4e4bad95219ab1ac",
+    "rollout.py": "df8b6a2cd8efd1d0fdcad819a2c4187e829997189c9d6f249ecf89422df52bd6",
+    "probe.py": "af5129babb9469e250706febf397c6eb8ddb047f88e4a89dee299c37eb693d99",
+    "planning.py": "f5607de1ac908be8a5b62128cc612eb1035b9581e6321e746a36137a288f2565",
+    "tests.py": "faaba262dfdd8ff59af7c997bab9a344f26d91d9a3b840694547beec340c4fd0",
+    "design.json": "c0288e50a930477bee5ffac0284f8e5f690ecf1c252feeacba24815ac92791f5",
+    "replay.py": "211f8086ae394f58501011b7e9d2fb4e0ec6b9d266c8463de010f5910d8337e8",
+    "confirm.py": "2230eb7c062dd2a8f657ada430e6a4220863c093a954d5eb4ab4f02b8c430828"
+  }
+}
